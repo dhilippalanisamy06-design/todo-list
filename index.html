@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhilip Tasks | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">Dhilip<span>Tasks.</span></h2>
+
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="#" class="nav-link active" data-filter="all">▦ Dashboard</a>
+            <a href="#" class="nav-link" data-filter="all">☷ All Tasks</a>
+            <a href="#" class="nav-link" data-filter="active">◷ In Progress</a>
+            <a href="#" class="nav-link" data-filter="completed">✓ Completed</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">D</div>
+                <div>
+                    <h4>Dhilip</h4>
+                    <p>Personal Workspace</p>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="small-title">WORKSPACE / DASHBOARD</p>
+                <h1>Dashboard Overview</h1>
+            </div>
+            <div class="user-profile">D</div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <h2>Welcome back, Dhilip! 👋</h2>
+                <p>Manage your tasks and stay productive every day.</p>
+            </div>
+            <div class="date-box" id="currentDate"></div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon blue">☷</div>
+                <p>Total Tasks</p>
+                <h2 id="totalCount">0</h2>
+                <span>All your tasks</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">◷</div>
+                <p>In Progress</p>
+                <h2 id="activeCount">0</h2>
+                <span>Tasks remaining</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <p>Completed</p>
+                <h2 id="completedCount">0</h2>
+                <span>Successfully finished</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon purple">↗</div>
+                <p>Completion Rate</p>
+                <h2 id="progressPercent">0%</h2>
+                <div class="progress-track">
+                    <div id="progressBar"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Task Management -->
+        <section class="task-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="small-title">TASK MANAGEMENT</p>
+                    <h2>My Tasks</h2>
+                </div>
+                <span id="taskSummary">0 tasks</span>
+            </div>
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your task..."
+                    maxlength="120"
+                    required
+                >
+                <button type="submit">+ Add Task</button>
+            </form>
+
+            <!-- Filters -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <p id="emptyMessage" class="empty-message">
+                No tasks available. Add your first task!
+            </p>
+
+            <div class="task-footer">
+                <span id="remainingText">0 tasks remaining</span>
+                <button id="clearCompleted">Clear Completed</button>
+            </div>
+
+        </section>
+
+        <footer>
+            © 2026 Dhilip Tasks. All rights reserved.
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
